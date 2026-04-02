@@ -1,0 +1,13 @@
+# Virtual environments
+wenv/
+venv/
+env/
+
+# Python cache / byte-compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Project specific directories
+chrome_suno_profile/
+suno_cache/
